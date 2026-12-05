@@ -78,3 +78,8 @@ For detailed setup instructions, see [INSTALLATION.md](INSTALLATION.md).
 ## Version
 
 Current package version: **3.0.0**. See [CHANGELOG.md](CHANGELOG.md) for release history.
+
+## Contributors
+
+- **[@doyouloveme3245-ux](https://github.com/doyouloveme3245-ux)** – Project Creator & Maintainer
+- **Google Antigravity** – AI-Assisted Development
